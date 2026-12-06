@@ -1,6 +1,6 @@
 # ভূমিকা
 
-আমি **মোহাম্মদ সজীবুর রহমান সজীব লস্কর পাপেল**। বর্তমানে চীনের শানশি প্রদেশের আনকাং বিশ্ববিদ্যালয়ের কম্পিউটার বিজ্ঞান ও প্রযুক্তি বিষয়ের উপর **B.Sc** অনার্স করছি। আমি [ব্রাহ্মণবাড়িয়া ট্রিবিউন](https://brahmanbariatribune.com/) এবং [আর্টিকেল ফর পিপলের](https://articleforpeople.com/) ইডিটর। এছাড়াও আমি [Our Brahmanbaria App](https://play.google.com/store/apps/details?id=com.techsajib.amaderbbaria&hl=en) ও [Online Trending Shop](https://www.facebook.com/OnlineTrendingShop/) এর প্রতিষ্ঠাতা। 
+আমি **মোহাম্মদ সজীবুর রহমান সজীব লস্কর পাপেল**। 
 
 ## কিছু কথা
 
